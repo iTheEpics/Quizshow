@@ -1,0 +1,591 @@
+>>> Was ist Scratch hauptsächlich?
+>> 1) Eine Programmiersprache für professionelle Entwickler 2) Eine visuelle Lernumgebung für Kinder und Anfänger 3) Ein Texteditor 4) Ein Betriebssystem
+> 2
+
+>>> Scratch: Wie nennt man die farbigen Bausteine, die man in Scratch zusammenzieht, um Programme zu erstellen?
+>> 1) Skripte 2) Blöcke 3) Klassen 4) Funktionen
+> 2
+
+>>> Scratch: Welcher Block wird verwendet, um ein Ereignis zu starten, wenn die grüne Flagge angeklickt wird?
+>> 1) „when key pressed“ 2) „when backdrop switches to“ 3) „when green flag clicked“ 4) „when sprite clicked“
+> 3
+
+>>> Wie kann man in Scratch die Position eines Sprites auf dem Bildschirm ändern?
+>> 1) Mit dem Block „go to x: … y: …“ 2) Mit dem Block „set size to …“ 3) Mit dem Block „change color effect by …“ 4) Mit dem Block „play sound …“
+> 1
+
+>>> Welcher Block bei Scratch ermöglicht das Wiederholen einer Anweisung mehrmals?
+>> 1) „forever“ 2) „repeat … times“ 3) „if … then“ 4) „wait … seconds“
+> 2
+
+>>> Was liefert der Ausdruck `a % b` in C++?
+>> 1) Den Quotienten von a und b 2) Den Rest der ganzzahligen Division von a durch b 3) Den größten gemeinsamen Teiler von a und b 4) Den absoluten Wert von a minus b
+> 2
+
+>>> Wie lautet das Ergebnis von `17 % 5`?
+>> 1) 2 2) 3 3) 4 4) 0
+> 1
+
+>>> Was passiert, wenn der Divisor im Modulo‑Operator `0` ist (z. B. `x % 0`)? 
+>> 1) Das Ergebnis ist immer 0 2) Das Ergebnis ist `x` 3) Das führt zu undefiniertem Verhalten (Division‑by‑zero) 4) Der Compiler gibt einen Fehler zur Compile‑Zeit
+> 3
+
+>>> Welcher Ausdruck gibt den gleichen Wert wie `n % 10` für nicht‑negative `n`, aber ohne den Modulo‑Operator zu verwenden?
+>> 1) `n - (n / 10) * 10` 2) `n / 10` 3) `n * 10` 4) `n % 2`
+> 1
+
+>>> Wie kann man prüfen, ob eine ganze Zahl `x` gerade ist, indem man den Modulo‑Operator verwendet?
+>> 1) `x % 2 == 1` 2) `x % 2 == 0` 3) `x % 3 == 0` 4) `x % 5 == 0`
+> 2
+
+>>> Was ist das Ergebnis von `-13 % 5`?
+>> 1) -3 2) 2 3) -2 4) es kommt auf den Compiler an 
+> 4
+
+>>> Welcher Ausdruck liefert `true`, wenn `n` ein Vielfaches von 7 ist?
+>> 1) `n % 7 == 7` 2) `n % 7 == 0` 3) `n % 7 != 0` 4) `n % 7 > 0`
+> 2
+
+>>> Wie kann man mit dem Modulo‑Operator eine zyklische Indexierung für ein Array `arr` mit Länge `len` implementieren?
+>> 1) `arr[i % len]` 2) `arr[i / len]` 3) `arr[i * len]` 4) `arr[i - len]`
+> 1
+
+>>> Welcher Ausdruck gibt den Rest einer Division von `a` durch `b`, wobei `b` immer positiv ist, und das Ergebnis immer im Bereich `[0, b‑1]` liegt, selbst wenn `a` negativ ist?
+>> 1) `(a % b + b) % b` 2) `abs(a) % b` 3) `a % b` 4) `b - (a % b)`
+> 1
+
+>>> Warum wird der Modulo‑Operator häufig verwendet, um Hash‑Tabellen‑Indizes zu berechnen?
+>> 1) Er erzeugt immer den kleinsten möglichen Index. 2) Er verteilt Schlüssel gleichmäßig über einen begrenzten Index‑Bereich (Tabellengröße). 3) Er verschlüsselt die Schlüssel. 4) Er erhöht die Tabellengröße automatisch.
+> 2
+
+>>> Was war die Zuse Z3?
+>> 1) Der erste kommerzielle Personal‑Computer 2) Der weltweit erste funktionsfähige programmgesteuerte elektromechanische Rechner 3) Ein frühes Netzwerk‑Router‑Modell 4) Ein Satellitensystem
+> 2
+
+>>> In welchem Jahr wurde die Zuse Z3 fertiggestellt?
+>> 1) 1936 2) 1941 3) 1945 4) 1950
+> 2
+
+>>> Welche Art von Speichertechnologie nutzte die Zuse Z3 für ihre Daten?
+>> 1) Magnetbänder 2) Relais‑Speicher (Schalter) 3) Lochkarten 4) Festplatten
+> 2
+
+>>> Wer war der Erfinder der Zuse Z3?
+>> 1) Alan Turing 2) Konrad Zuse 3) John von Neumann 4) Charles Babbage
+> 2
+
+>>> Welche logische Schaltung wurde in der Zuse Z3 verwendet, um arithmetische Operationen zu realisieren?
+>> 1) Elektronische Transistoren 2) Relais‑basierte Schaltungen 3) Vakuumröhren 4) Optische Logik
+> 2
+
+>>> Welche Aufgabe hat `srand()` im Zusammenhang mit `rand()`?
+>> 1) Sie erzeugt einen Zufallswert. 2) Sie setzt den Seed (Startwert) des Pseudo‑Zufalls‑Generators. 3) Sie gibt den zuletzt erzeugten Zufallswert zurück. 4) Sie beendet den Zufalls‑Generator.
+> 2
+
+>>> Was passiert, wenn man `rand()` mehrfach aufruft, ohne vorher `srand()` zu verwenden?
+>> 1) Jeder Aufruf liefert einen völlig neuen Wert. 2) Alle Aufrufe liefern dieselbe Sequenz, die bei Programmstart festgelegt ist. 3) `rand()` gibt immer 0 zurück. 4) Das Programm wirft einen Laufzeitfehler.
+> 2
+
+>>> Warum wird häufig `srand(time(nullptr))` zu Beginn eines Programms aufgerufen?
+>> 1) Um die aktuelle Uhrzeit als Seed zu verwenden, damit die erzeugte Zahlenfolge bei jedem Programmstart variiert. 2) Um die Laufzeit zu verkürzen. 3) Um `rand()` zu deaktivieren. 4) Um den Rückgabewert von `rand()` zu verdoppeln.
+> 1
+
+>>> Welcher Aufruf ist korrekt, um den Seed nur **einmal** zu setzen, bevor mehrere `rand()`‑Aufrufe folgen?
+>> 1) for(int i=0;i<10;i++) srand(i); 2) srand(42); // einmalig, dann viele rand() 3) srand(); rand(); 4) srand(time(nullptr)); srand(time(nullptr));
+> 2
+
+>>> Wie kann man feststellen, ob ein Programm den Seed bereits gesetzt hat, bevor `rand()` verwendet wird?
+>> 1) `rand()` liefert -1, wenn kein Seed gesetzt ist. 2) Es gibt keine direkte Möglichkeit; man muss selbst nachverfolgen, ob `srand()` aufgerufen wurde. 3) `srand()` gibt einen booleschen Wert zurück. 4) `rand()` wirft eine Ausnahme, wenn kein Seed gesetzt ist.
+> 2
+
+>>> Was bedeutet die Abkürzung CPU in der Informatik?
+>> 1) Central Processing Unit 2) Computer Power Utility 3) Core Programming Unit 4) Control Peripheral Unit
+> 1
+
+>>> Welches Datenmodell beschreibt, wie ein Computer Daten in Bits und Bytes speichert?
+>> 1) Von‑Neumann‑Architektur 2) Harvard‑Architektur 3) Binäres Zahlensystem 4) ASCII‑Kodierung
+> 3
+
+>>> Was ist ein Algorithmus?
+>> 1) Eine Programmiersprache 2) Eine Schritt‑für‑Schritt‑Anleitung zur Lösung eines Problems 3) Ein Hardware‑Chip 4) Ein Betriebssystem
+> 2
+
+>>> Welche der folgenden Aussagen beschreibt ein Betriebssystem korrekt?
+>> 1) Es ist ein Texteditor. 2) Es verwaltet Hardware‑Ressourcen und bietet Dienste für Programme. 3) Es ist ein Netzwerkprotokoll. 4) Es ist ein Datenbankmanagementsystem.
+> 2
+
+>>> Was versteht man unter „Big‑O‑Notation“?
+>> 1) Eine Messung der Speichergröße 2) Eine Notation zur Beschreibung des asymptotischen Wachstums von Algorithmen 3) Ein Dateiformat 4) Ein Netzwerkstandard
+> 2
+
+>>> Was ist ein Compiler?
+>> 1) Ein Programm, das Quellcode in Maschinencode übersetzt. 2) Ein Texteditor. 3) Ein Datenbank‑Server. 4) Ein Netzwerk‑Router.
+> 1
+
+>>> Welche Header‑Datei muss eingebunden werden, um `rand()` und `srand()` zu verwenden?
+>> 1) <cstdlib> 2) <ctime> 3) <random> 4) <iostream>
+> 1
+
+>>> Was bewirkt der Aufruf `srand(time(nullptr));` zu Beginn eines Programms?
+>> 1) Er setzt den Zufalls‑Seed auf einen festen Wert. 2) Er initialisiert den Zufalls‑Generator mit der aktuellen Zeit, sodass jede Ausführung andere Werte liefert. 3) Er schließt den Zufalls‑Generator. 4) Er erzeugt eine zufällige Zahl.
+> 2
+
+>>> Welcher Wertebereich wird von `rand()` standardmäßig zurückgegeben?
+>> 1) 0 bis 1 (float) 2) 0 bis RAND_MAX 3) –RAND_MAX bis +RAND_MAX 4) 1 bis 100
+> 2
+
+>>> Wie erzeugt man eine zufällige ganze Zahl im Bereich 0 bis 9 inkl.?
+>> 1) rand() % 10 2) rand() / 10 3) (rand() % 9) + 1 4) rand() % 9
+> 1
+
+>>> Warum ist `rand() % n` für große Werte von `n` nicht ideal?
+>> 1) Es ist langsamer als andere Methoden. 2) Es kann zu einer verzerrten Verteilung führen, weil `RAND_MAX+1` nicht immer ein Vielfaches von `n` ist. 3) Es erzeugt immer 0. 4) Es ist nicht standardkonform.
+> 2
+
+>>> Welcher C++‑Standard bietet eine bessere Alternative zu `rand()`/`srand()`?
+>> 1) C++98 2) C++11 3) C++03 4) C++98/03
+> 2
+
+>>> Wie erzeugt man mit der C++11‑Bibliothek eine gleichverteilte ganze Zahl zwischen 1 und 6?
+>> 1) std::uniform_int_distribution<int> dist(1,6); int roll = dist(gen); 2) std::rand()%6+1; 3) std::random_device rd; rd()%6+1; 4) std::mt19937(6);
+> 1
+
+>>> Was ist die empfohlene Vorgehensweise, wenn man `rand()` in einer Schleife mehrfach aufruft?
+>> 1) `srand()` in jeder Iteration erneut aufrufen. 2) `srand()` einmal vor der Schleife setzen und dann nur `rand()` verwenden. 3) `rand()` nicht verwenden, sondern `std::random_device`. 4) Keine Initialisierung nötig.
+> 2
+
+>>> Wie kann man prüfen, ob `rand()` erfolgreich einen Wert erzeugt hat?
+>> 1) `rand()` liefert immer einen Wert, ein Fehlercheck ist nicht nötig. 2) `if(rand() == -1) …` 3) `if(errno) …` 4) `if(rand() == RAND_MAX) …`
+> 1
+
+>>> Welche Methode positioniert den Lesezeiger einer `std::ifstream` an den Anfang der Datei?
+>> 1) file.seekg(0, std::ios::beg) 2) file.seekg(std::ios::beg) 3) file.rewind() 4) file.seekg(0)
+> 1
+
+>>> Wie kann man den Lesezeiger um 100 Byte relativ zur aktuellen Position verschieben?
+>> 1) file.seekg(100, std::ios::cur) 2) file.seekg(100) 3) file.seekg(std::ios::cur, 100) 4) file.move(100)
+> 1
+
+>>> Welcher Rückgabewert von `seekg` zeigt an, dass das Positionieren fehlgeschlagen ist?
+>> 1) `false` 2) `nullptr` 3) `std::ios::failbit` gesetzt (z. B. `!file`) 4) `0`
+> 3
+
+>>> Welcher Header muss eingebunden werden, um `std::fstream` zu verwenden?
+>> 1) <iostream> 2) <fstream> 3) <stream> 4) <cstdio>
+> 2
+
+>>> Wie öffnet man eine Datei `data.txt` zum Schreiben (überschreiben) mit `std::ofstream`?
+>> 1) std::ofstream out("data.txt"); 2) std::ofstream out; out.open("data.txt", std::ios::out); 3) Beide 1 und 2 4) std::ofstream out("data.txt", std::ios::app);
+> 3
+
+>>> Welche `ios`‑Modi kombiniert man, um eine Datei zum Lesen und Schreiben zu öffnen, ohne sie zu leeren?
+>> 1) std::ios::in | std::ios::out 2) std::ios::app | std::ios::in 3) std: :ios::binary | std::ios::trunc 4) std::ios::ate | std::ios::out
+> 1
+
+>>> Wie prüft man, ob das Öffnen einer `std::ifstream` erfolgreich war?
+>> 1) if(in) … 2) if(in.is_open()) … 3) if(!in.fail()) … 4) Alle genannten Varianten
+> 4
+
+>>> Welcher Befehl schreibt den Text „Hello“ in einen bereits geöffneten `std::ofstream` `out`?
+>> 1) out << "Hello"; 2) out.write("Hello", 5); 3) Beide 1 und 2 4) out.put('H');
+> 3
+
+>>> Wie liest man zeilenweise aus einer `std::ifstream` `in` in einen `std::string` `line`?
+>> 1) while(std::getline(in, line)) { … } 2) in >> line; 3) in.getline(line.data(), line.size()); 4) while(in.readsome(line)) { … }
+> 1
+
+>>> Welche Methode schließt eine geöffnete Datei `file`?
+>> 1) file.close(); 2) file.flush(); 3) delete file; 4) file.end();
+> 1
+
+>>> Was ist die korrekte Syntax, um einen leeren `std::string` zu deklarieren?
+>> 1) std::string s; 2) string s = ""; 3) std::string s = nullptr; 4) std::string s = new string();
+> 1
+
+>>> Wie fügt man einem bestehenden `std::string` `s` den Text „World“ an das Ende an?
+>> 1) s.append("World"); 2) s + "World"; 3) s += "World"; 4) Alle genannten Varianten (1‑3)
+> 4
+
+>>> Welche Methode liefert die Länge eines `std::string` in Zeichen?
+>> 1) s.size() 2) s.length() 3) s.count() 4) s.capacity()
+> 2
+
+>>> Wie greift man auf das Zeichen an Position 3 (null‑basiert) eines `std::string` `s` zu?
+>> 1) s[3] 2) s.at(3) 3) *(s.c_str()+3) 4) Alle genannten Varianten
+> 4
+
+>>> Welche Anweisung gibt den Inhalt eines `std::string` `msg` auf der Konsole aus?
+>> 1) std::cout << msg; 2) printf("%s", msg.c_str()); 3) std::cout << msg.c_str(); 4) Alle genannten Varianten
+> 4
+
+>>> Wie vergleicht man zwei `std::string`‑Objekte `a` und `b` auf Gleichheit?
+>> 1) a == b 2) a.compare(b) == 0 3) strcmp(a.c_str(), b.c_str()) == 0 4) Alle genannten Varianten
+> 4
+
+>>> Welche Methode entfernt das letzte Zeichen eines `std::string` `s`?
+>> 1) s.pop_back(); 2) s.erase(s.size()-1); 3) s.remove(s.size()-1); 4) Sowohl 1 als auch 2
+> 4
+
+>>> Wie konvertiert man einen `std::string` `s` in ein C‑String (`const char*`)?
+>> 1) s.c_str() 2) s.data() 3) &s[0] 4) Alle genannten Varianten (1‑3)
+> 4
+
+>>> Welche Methode ersetzt alle Vorkommen des Teilstrings „cat“ durch „dog“ in `std::string` `s` (C++20)?
+>> 1) s.replace("cat", "dog"); 2) s = std::regex_replace(s, std::regex("cat"), "dog"); 3) s = std::string(s).replace(s.find("cat"), 3, "dog"); 4) Es gibt keine direkte `replace_all`; man muss `std::regex_replace` oder eigene Schleife verwenden.
+> 4
+
+>>> Wie liest man einen gesamten Textzeile aus `std::cin` in einen `std::string` `line` ein?
+>> 1) std::cin >> line; 2) std::getline(std::cin, line); 3) std::cin.getline(line.data(), line.size()); 4) Beide 1 und 2 (aber 2 liest bis Zeilenende)
+> 2
+
+>>> Was ist die korrekte Syntax, um ein C‑String‑Array von 20 Zeichen zu deklarieren?
+>> 1) char str[20]; 2) char str = new char[20]; 3) string str[20]; 4) char* str = "20";
+> 1
+
+>>> Wie weist man einem bereits deklarierten C‑String `char name[10];` den Text „Bob“ zu?
+>> 1) name = "Bob"; 2) strcpy(name, "Bob"); 3) name.copy("Bob"); 4) strncpy(name, "Bob", 10);
+> 2
+
+>>> Welcher Header muss eingebunden werden, um `strcpy` und `strlen` zu verwenden?
+>> 1) <iostream> 2) <cstring> 3) <string> 4) <cstdio>
+> 2
+
+>>> Wie ermittelt man die Länge eines C‑Strings `char txt[] = "Hello";`?
+>> 1) txt.length() 2) sizeof(txt) 3) strlen(txt) 4) txt.size()
+> 3
+
+>>> Welche Anweisung gibt den Inhalt eines C‑Strings `msg` auf der Konsole aus?
+>> 1) cout << msg; 2) printf("%s", msg); 3) puts(msg); 4) Alle genannten Varianten
+> 4
+
+>>> Wie kann man einen C‑String `src` in einen anderen `dest` kopieren, wobei `dest` groß genug ist?
+>> 1) dest = src; 2) strcpy(dest, src); 3) memcpy(dest, src, sizeof(src)); 4) strncpy(dest, src, sizeof(dest));
+> 2
+
+>>> Was passiert, wenn man `strcpy` verwendet und das Ziel‑Array zu klein ist?
+>> 1) Der Compiler gibt einen Fehler. 2) Es entsteht ein Buffer‑Overflow (undefiniertes Verhalten). 3) Der Inhalt wird automatisch gekürzt. 4) Nichts, es ist sicher.
+> 2
+
+>>> Wie vergleicht man zwei C‑Strings `a` und `b` auf Gleichheit?
+>> 1) a == b 2) strcmp(a, b) == 0 3) a.equals(b) 4) std::string(a) == std::string(b)
+> 2
+
+>>> Welche Funktion verwendet man, um einen Teil eines C‑Strings zu ersetzen oder zu entfernen?
+>> 1) strcpy 2) strcat 3) strncpy 4) Es gibt keine direkte C‑String‑Funktion; man muss manuell bearbeiten oder `std::string` nutzen.
+> 4
+
+>>> Wie kann man einen C‑String `char buf[50];` mit einer formatieren Zeichenkette füllen (z. B. „Score: 10“)?
+>> 1) sprintf(buf, "Score: %d", 10); 2) snprintf(buf, 50, "Score: %d", 10); 3) Both 1 and 2 (but 2 is safer) 4) strcat(buf, "Score: 10");
+> 3
+
+>>> Was liefert der Operator `&` bei einer Variablen `x`?
+>> 1) Den Wert von `x` 2) Die Speicheradresse von `x` 3) Einen Zeiger auf `x` 4) Einen Referenz‑Alias
+> 2
+
+>>> Wie deklariert man einen Zeiger `p`, der auf einen `int` zeigen soll?
+>> 1) int* p; 2) int p*; 3) pointer int p; 4) int &p;
+> 1
+
+>>> Welcher Ausdruck gibt den Wert der Variablen `a` zurück, wenn `int* p = &a;`?
+>> 1) p 2) *p 3) &p 4) *&a
+> 2
+
+>>> Was passiert, wenn man einen nicht initialisierten Zeiger dereferenziert?
+>> 1) Der Compiler gibt einen Fehler 2) Das Programm läuft normal 3) Undefined Behaviour 4) Der Zeiger wird automatisch `nullptr`
+> 3
+
+>>> Wie setzt man einen Zeiger `p` auf `nullptr`?
+>> 1) p = 0; 2) p = NULL; 3) p = nullptr; 4) Alle genannten Varianten
+> 4
+
+>>> Welcher Ausdruck ist korrekt, um das zweite Element eines `int`‑Arrays `arr` zu erhalten?
+>> 1) arr[1] 2) *(arr + 1) 3) &arr[1] 4) Alle genannten Varianten
+> 4
+
+>>> Wie kann man mit einem Zeiger `p` auf ein Array von `int` zum nächsten Element springen?
+>> 1) p++; 2) ++p; 3) p = p + 1; 4) Alle genannten Varianten
+> 4
+
+>>> Welche Syntax greift auf das Mitglied `value` einer Struktur `S` über einen Zeiger `ptr` zu?
+>> 1) ptr.value 2) (*ptr).value 3) ptr->value 4) Beide 2 und 3
+> 4
+
+>>> Wie gibt man einer Funktion einen Zeigerparameter, damit sie das Original ändern kann?
+>> 1) void foo(int a); 2) void foo(int &a); 3) void foo(int *a); 4) void foo(const int *a);
+> 3
+
+>>> Was ist der Unterschied zwischen `int* p;` und `int *p;`?
+>> 1) Es gibt keinen Unterschied 2) Der erste ist ein Zeiger, der zweite ein Array 3) Der erste ist ein Pointer‑Typ, der zweite ein Referenztyp 4) Der Compiler behandelt sie unterschiedlich
+> 1
+
+>>> Wie deklariert man eine Funktion `greet`, die keinen Rückgabewert hat und keinen Parameter erwartet?
+>> 1) void greet(); 2) int greet(void); 3) void greet(void); 4) auto greet() -> void;
+> 1
+
+>>> Welche Syntax ruft die Funktion `greet` ohne Argumente korrekt auf?
+>> 1) greet; 2) greet(); 3) call greet(); 4) greet[];
+> 2
+
+>>> Wie definiert man eine Funktion `square`, die einen `int`‑Parameter `x` entgegennimmt und das Quadrat als `int` zurückgibt?
+>> 1) int square(int x) { return x * x; } 2) void square(int x) { return x * x; } 3) int square(int x); 4) auto square(int x) -> int;
+> 1
+
+>>> Wie ruft man die Funktion `square` mit dem Argument `7` auf und speichert das Ergebnis in einer Variable `result`?
+>> 1) int result = square 7; 2) int result = square(7); 3) result = square[7]; 4) int result; result = square(7);
+> 2
+
+>>> Welche Deklaration beschreibt eine Funktion, die einen konstanten Referenz‑Parameter vom Typ `std::string` erhält und einen `size_t` zurückgibt?
+>> 1) size_t length(const std::string &s); 2) size_t length(std::string s); 3) void length(const std::string &s); 4) const size_t length(std::string &s);
+> 1
+
+>>> Wie definiert man eine Inline‑Funktion `max` die zwei `int`‑Werte vergleicht und den größeren zurückgibt?
+>> 1) inline int max(int a, int b) { return (a > b) ? a : b; } 2) int inline max(int a, int b) { return a > b ? a : b; } 3) inline void max(int a, int b); 4) static inline int max(int a, int b); 
+> 1
+
+>>> Welche Syntax ermöglicht das Übergeben eines Arguments per Referenz, sodass die Funktion das Original ändern kann?
+>> 1) void modify(int a); 2) void modify(int &a); 3) void modify(const int &a); 4) void modify(int *a);
+> 2
+
+>>> Wie gibt man einer Funktion `compute` einen Standardwert von `10` für den Parameter `offset`?
+>> 1) void compute(int offset = 10); 2) void compute(int offset =10); 3) void compute(int offset); 4) void compute(int =10);
+> 1
+
+>>> Welche Aussage ist korrekt für eine Funktion, die keinen Rückgabewert hat, aber einen Parameter per const‑Referenz empfängt?
+>> 1) void show(const MyClass &obj); 2) int show(const MyClass &obj); 3) void show(MyClass &obj); 4) const void show(MyClass obj);
+> 1
+
+>>> Wie definiert man eine rekursive Funktion `factorial`, die die Fakultät einer positiven ganzen Zahl berechnet?
+>> 1) int factorial(int n) { if(n<=1) return 1; return n * factorial(n-1); } 2) int factorial(int n) { while(n>1) n *= --n; return n; } 3) void factorial(int n); 4) int factorial(int n) { return n!; }
+> 1
+
+>>> Was ist die korrekte Syntax, um eine Variable vom Typ `int` zu deklarieren und zu initialisieren?
+>> 1) int x = 0; 2) int x; x = 0; 3) int = 0 x; 4) var int x = 0;
+> 1
+
+>>> Wie gibt man in C++ den Text „Hello, World!“ auf der Konsole aus?
+>> 1) cout << "Hello, World!"; 2) printf("Hello, World!"); 3) System.out.println("Hello, World!"); 4) echo "Hello, World!";
+> 1
+
+>>> Welcher Header muss eingebunden werden, um `std::cout` zu verwenden?
+>> 1) <iostream> 2) <stdio.h> 3) <string> 4) <vector>
+> 1
+
+>>> Wie schreibt man eine `for`‑Schleife, die die Zahlen 0 bis 4 ausgibt?
+>> 1) for(int i=0; i<5; ++i) cout<<i; 2) for(i=0; i<=4; i++) cout<<i; 3) for(int i=0; i<=5; i++) cout<<i; 4) for(int i=1; i<5; i++) cout<<i;
+> 1
+
+>>> Welche Anweisung beendet sofort die aktuelle Schleife?
+>> 1) continue 2) break 3) exit 4) stop
+> 2
+
+>>> Wie prüft man, ob eine Variable `n` größer als 10 ist?
+>> 1) if(n > 10) 2) if(n < 10) 3) while(n > 10) 4) switch(n)
+> 1
+
+>>> Welche Syntax definiert eine Funktion `add` die zwei `int`‑Parameter addiert und das Ergebnis zurückgibt?
+>> 1) int add(int a, int b) { return a + b; } 2) void add(int a, int b) { return a + b; } 3) int add(int a; int b) { return a + b; } 4) auto add(int a, int b) -> int { return a + b; }
+> 1
+
+>>> Welcher Operator wird verwendet, um den Wert einer Variable zu erhöhen und gleichzeitig den alten Wert zurückzugeben?
+>> 1) ++i 2) i++ 3) --i 4) i--
+> 2
+
+>>> Wie bindet man den Namespace `std` ein, sodass man `cout` ohne Präfix verwenden kann?
+>> 1) using namespace std; 2) import std; 3) include std; 4) using std;
+> 1
+
+>>> Wie deklariert man eine Funktion, die keinen Rückgabewert hat und keine Parameter erwartet?
+>> 1) void foo(); 2) int foo(void); 3) void foo(void); 4) auto foo() -> void;
+> 3
+
+>>> Welche Syntax ist korrekt, um einer Funktion `add` zwei `int`‑Parameter zu übergeben und einen `int` zurückzugeben?
+>> 1) int add(int a, int b); 2) void add(int a, int b); 3) int add(int a; int b); 4) auto add(int a, int b) -> int;
+> 1
+
+>>> Wie ruft man die Funktion `max` mit den Argumenten `5` und `10` auf?
+>> 1) max 5, 10; 2) max(5, 10); 3) max[5,10]; 4) max{5,10};
+> 2
+
+>>> Was ist die korrekte Art, einer Funktion einen Parameter per Referenz zu übergeben, sodass Änderungen im Funktionskörper die Originalvariable beeinflussen?
+>> 1) void foo(int& x); 2) void foo(int *x); 3) void foo(int x); 4) void foo(const int& x);
+> 1
+
+>>> Wie definiert man eine Inline‑Funktion, die das Quadrat einer Zahl berechnet?
+>> 1) inline int sq(int x){ return x*x; } 2) int inline sq(int x){ return x*x; } 3) inline int sq(int x); 4) static inline int sq(int x){ return x*x;}
+> 1
+
+>>> Welche Deklaration beschreibt eine Funktion, die einen `std::string` zurückgibt und einen konstanten Referenz‑Parameter vom Typ `std::string` erhält?
+>> 1) std::string func(const std::string& s); 2) std::string func(std::string s); 3) void func(std::string& s); 4) const std::string func(std::string s);
+> 1
+
+>>> Wie überlädt man die Funktion `print` für einen `int`‑ und einen `double`‑Parameter?
+>> 1) void print(int); void print(double); 2) void print(int x); double print(double y); 3) int print(int); void print(double); 4) void print(int x) const; void print(double y) const;
+> 1
+
+>>> Welche Syntax verwendet man, um einer Funktion einen Standardwert für den Parameter `count` zu geben?
+>> 1) void foo(int count = 10); 2) void foo(int count =10); 3) void foo(int count =); 4) void foo(int count);
+> 1
+
+>>> Welche Deklaration beschreibt eine Funktion, die ein Array von `int` mit fester Größe 5 als Parameter erhält?
+>> 1) void foo(int arr[5]); 2) void foo(int* arr[5]); 3) void foo(int arr[]); 4) void foo(int (&arr)[5]);
+> 4
+
+>>> Welche Schleife wird verwendet, um einen Block mindestens einmal auszuführen, bevor die Bedingung geprüft wird?
+>> 1) for 2) while 3) do‑while 4) foreach
+> 3
+
+>>> Wie nennt man die Schleife, die eine feste Anzahl von Durchläufen ausführt, wobei die Schleifenvariable im Kopf definiert wird?
+>> 1) while 2) do‑while 3) for 4) loop
+> 3
+
+>>> Welche Schleife eignet sich, wenn die Abbruchbedingung erst am Ende des Durchlaufs geprüft werden soll?
+>> 1) for 2) while 3) do‑while 4) foreach
+> 3
+
+>>> Wie schreibt man eine Endlosschleife, die nur durch `break` beendet wird?
+>> 1) while(true) 2) for(;;) 3) do{}while(true) 4) Alle genannten Varianten
+> 4
+
+>>> Wie prüft man, ob eine Ganzzahl `n` gerade ist?
+>> 1) n % 2 == 0 2) n / 2 == 0 3) n & 1 4) n ^ 2
+> 1
+
+>>> Welche Bedingung ist korrekt, um zu prüfen, ob `x` zwischen 10 und 20 (inklusive) liegt?
+>> 1) x > 10 && x < 20 2) 10 <= x && x <= 20 3) x >= 10 || x <= 20 4) x == 10 && x == 20
+> 2
+
+>>> Wie schreibt man eine `if‑else`‑Konstruktion, die prüft, ob ein Zeichen `c` ein Kleinbuchstabe ist?
+>> 1) if(c >= 'a' && c <= 'z') else … 2) if(c > 'a' && c < 'z') else … 3) if('a' <= c <= 'z') else … 4) if(islower(c)) else …
+> 1
+
+>>> Welcher Ausdruck gibt `true` zurück, wenn die Variable `score` größer oder gleich 100 ist?
+>> 1) score > 100 2) score >= 100 3) score == 100 4) score != 100
+> 2
+
+>>> Wie lautet die korrekte Syntax für einen `switch`‑Block, der den Wert einer Variablen `option` prüft?
+>> 1) switch(option) { case 1: … break; default: … } 2) switch option { case 1: … } 3) switch(option) case 1: … 4) switch(option) { case 1: … }
+> 1
+
+>>> Welcher `case`‑Label‑Typ ist in C++ zulässig?
+>> 1) Nur Ganzzahlen 2) Nur Zeichen 3) Ganzzahlen, Zeichen und Enumerationen 4) Beliebige Datentypen
+> 3
+
+>>> Wie kann man im `switch`‑Statement mehrere Werte auf denselben Codeblock verweisen lassen?
+>> 1) case 1, 2: … 2) case 1: case 2: … 3) case (1|2): … 4) case 1 && 2: …
+> 2
+
+>>> Was passiert, wenn im `switch`‑Block kein `break` nach einem `case` steht?
+>> 1) Das Programm wirft einen Fehler 2) Es wird zum nächsten `case` gesprungen (Fall‑through) 3) Der `default`‑Zweig wird sofort ausgeführt 4) Der Compiler beendet die Ausführung
+> 2
+
+>>> Welcher Ausdruck prüft, ob ein Zeiger `p` nicht `nullptr` ist, bevor er dereferenziert wird?
+>> 1) if(p) … 2) if(p != NULL) … 3) if(p != nullptr) … 4) Alle genannten Varianten
+> 4
+
+>>> Wie schreibt man eine verschachtelte `if`‑`else`‑Struktur, um drei Bereiche (`low`, `mid`, `high`) zu unterscheiden?
+>> 1) if(x<10) … else if(x<20) … else … 2) if(x<10) … else if(x>20) … else … 3) if(x==10) … else if(x==20) … else … 4) switch(x) { … }
+> 1
+
+>>> Welche Bedingung ist korrekt, um zu prüfen, ob ein String `s` leer ist?
+>> 1) if(s == "") … 2) if(s.empty()) … 3) if(s.length() == 0) … 4) Alle genannten Varianten
+> 4
+
+>>> Wie kann man in einer `while`‑Schleife mehrere Bedingungen kombinieren, sodass die Schleife läuft, solange `a` kleiner 5 **und** `b` größer 0 ist?
+>> 1) while(a < 5 && b > 0) … 2) while(a < 5 || b > 0) … 3) while(a < 5 & b > 0) … 4) while(a < 5; b > 0) …
+> 1
+
+>>> Welcher Ausdruck gibt den Wert `3` zurück, wenn `int i = 2;` und `int j = ++i;`?
+>> 1) i 2) j 3) i + j 4) i - j
+> 2
+
+>>> Wie nennt man das Prinzip, bei dem ein `switch`‑Statement nur für ganzzahlige Konstanten verwendet werden darf?
+>> 1) Typensicherheit 2) Integral‑Konstante 3) Enumerations‑Check 4) Compile‑Time‑Binding
+> 2
+
+>>> Welche der folgenden Aussagen beschreibt einen Hauptvorteil von C/C++ gegenüber rein interpretierten Sprachen?
+>> 1) Sie bieten automatische Speicherbereinigung. 2) Sie ermöglichen direkte Speicher- und Hardwarezugriffe. 3) Sie benötigen keine Compiler. 4) Sie haben eine einheitliche Plattform‑unabhängige Laufzeit.
+> 2
+
+>>> Warum wird C/C++ häufig für System‑ und Embedded‑Entwicklung eingesetzt?
+>> 1) Sie besitzen eine umfangreiche Standardbibliothek für Web‑Entwicklung. 2) Sie erzeugen sehr kleine, effiziente Binärdateien. 3) Sie unterstützen nur objektorientierte Programmierung. 4) Sie laufen ausschließlich in einer virtuellen Maschine.
+> 2
+
+>>> Welcher Vorteil ergibt sich aus der statischen Typisierung von C/C++?
+>> 1) Typfehler werden erst zur Laufzeit entdeckt. 2) Der Compiler kann viele Fehler bereits beim Kompilieren erkennen. 3) Der Code ist immer langsamer. 4) Es gibt keine Möglichkeit, generischen Code zu schreiben.
+> 2
+
+>>> Wie trägt die Möglichkeit, Inline‑Assembler in C/C++ einzubinden, zur Leistungsoptimierung bei?
+>> 1) Sie verhindert jede Form von Optimierung. 2) Sie erlaubt dem Entwickler, kritische Abschnitte exakt zu steuern und zu optimieren. 3) Sie macht den Code portabel auf alle Architekturen. 4) Sie ersetzt den Bedarf an einem Compiler.
+> 2
+
+>>> Warum ist C/C++ besonders gut geeignet für die Entwicklung von Hochleistungs‑Bibliotheken (z. B. Grafik‑Engines)?
+>> 1) Sie bieten eingebaute GUI‑Komponenten. 2) Sie erlauben feinkörnige Kontrolle über Speicherlayout und CPU‑Instruktionen. 3) Sie benötigen keine Header‑Dateien. 4) Sie laufen ausschließlich im Browser.
+> 2
+
+>>> Welche Syntax verwendet man, um ein konstantes Referenzargument zu übergeben?
+>> 1) void foo(int &a); 2) void foo(const int &a); 3) void foo(int a); 4) void foo(int *a);
+> 2
+
+>>> Welcher Effekt hat das Übergeben eines großen Structs per value?
+>> 1) Keine Auswirkung auf die Laufzeit. 2) Es wird eine teure Kopie erstellt, was Speicher und Zeit kostet. 3) Der Compiler wandelt es automatisch in eine Referenz um. 4) Das Struct wird im Heap allokiert.
+> 2
+
+>>> Was versteht man in C++ unter „call by value“?
+>> 1) Der Funktionsparameter erhält eine Kopie des Arguments. 2) Der Funktionsparameter referenziert das Originalobjekt. 3) Der Parameter wird als Zeiger übergeben. 4) Der Parameter wird zur Compile‑Zeit ausgewertet.
+> 1
+
+>>> Was bedeutet „call by reference“ in C++?
+>> 1) Der Parameter wird als Zeiger übergeben. 2) Der Parameter erhält eine Kopie des Arguments. 3) Der Parameter ist ein Alias für das übergebene Argument. 4) Der Parameter wird nur lesbar gemacht.
+> 3
+
+>>> Wie kann man in C++ eine Funktion definieren, die ein Argument per reference empfängt?
+>> 1) void foo(int a); 2) void foo(int &a); 3) void foo(int *a); 4) void foo(const int a);
+> 2
+
+>>> Was ist ein Nachteil von call by reference gegenüber call by value?
+>> 1) Der Aufrufer kann das Originalobjekt unbeabsichtigt verändern. 2) Es erzeugt immer mehr Kopien. 3) Der Compiler kann keine Optimierungen durchführen. 4) Referenzen können nicht an Konstanten gebunden werden.
+> 1
+
+>>> Welche Aussage ist korrekt für primitive Datentypen (z. B. `int`) bei call by value?
+>> 1) Änderungen im Funktionskörper beeinflussen das Argument im Aufrufer. 2) Änderungen bleiben lokal zur Funktion. 3) Der Compiler zwingt immer eine Referenz. 4) Der Parameter wird im Heap gespeichert.
+> 2
+
+>>> Was gibt der Ausdruck `sizeof(char)` in den meisten C++‑Implementierungen zurück?
+>> 1) 0 2) 1 3) 2 4) 4
+> 2
+
+>>> Welches Schlüsselwort wird verwendet, um einen Zeiger auf eine Konstante zu deklarieren, sodass der Zeiger selbst geändert werden kann, aber nicht das Ziel?
+>> 1) const 2) mutable 3) volatile 4) static
+> 1
+
+>>> Welches Schlüsselwort wird verwendet, um eine Funktion zu deklarieren, die keinen Rückgabewert hat?
+>> 1) void 2) int 3) return 4) null
+> 1
+
+>>> Welche Schleife wird in C++ verwendet, um einen Block genau so lange auszuführen, bis eine Bedingung false wird?
+>> 1) for 2) while 3) do‑while 4) foreach
+> 2
+
+>>> Welche Schleife wird verwendet, wenn man die Schleifenvariable erst nach dem ersten Durchlauf erhöhen möchte?
+>> 1) for 2) while 3) do‑while 4) foreach
+> 3
+
+>>> Wie schreibt man eine `if‑else`‑Konstruktion, die prüft, ob ein Zeichen `c` ein Großbuchstabe ist?
+>> 1) if(c >= 'A' && c <= 'Z') else … 2) if(c > 'A' && c < 'Z') else … 3) if('A' <= c <= 'Z') else … 4) if(isupper(c)) else …
+> 1
+
+>>> Was steht im Binärsystem für die Dezimalzahl 5?
+>> 1) 010 2) 101 3) 110 4) 111
+> 2
+
+>>> Welches Gerät wandelt analoge Signale in digitale Signale um?
+>> 1) Modem 2) Router 3) ADC 4) CPU
+> 3
+
+>>> Was beschreibt die Abkürzung “RAM”?
+>> 1) Read Access Memory 2) Random Access Memory 3) Rapid Application Module 4) Remote Allocation Method
+> 2
+
+>>> Was ist ein „Bug“ in der Softwareentwicklung?
+>> 1) Ein Feature 2) Ein Fehler im Code 3) Ein Testfall 4) Ein Compiler
+> 2
